@@ -1,9 +1,8 @@
-import Footer from '.';
+import { Footer } from './Footer';
 
 const meta = {
   component: Footer,
 };
-
 const Default = {
   args: {
     children: 'Footer',

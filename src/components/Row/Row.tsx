@@ -1,6 +1,10 @@
+import type { ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { ReactNode } from 'react';
-import Alignment, { AlignmentProps } from '../Alignment';
+
+import type { AlignmentProps  } from '../Alignment/Alignment';
+
+import { Alignment } from '../Alignment/Alignment';
 import { row } from './Row.module.css';
 
 interface RowProps extends AlignmentProps {
@@ -14,4 +18,4 @@ function Row(props: RowProps) {
 }
 
 export type { RowProps };
-export default Row;
+export { Row };

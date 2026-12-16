@@ -1,7 +1,7 @@
 import type { Key, ReactNode } from 'react';
 
 interface ListProps<Item> {
-  as?: 'ul' | 'ol';
+  as?: 'ol' | 'ul';
   items: Item[];
   renderItem: (item: Item) => ReactNode;
 }
@@ -21,4 +21,4 @@ function List<Item extends { id: Key }>(props: ListProps<Item>) {
 }
 
 export type { ListProps };
-export default List;
+export { List };

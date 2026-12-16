@@ -1,15 +1,14 @@
-import Gallery from '.';
+import { Gallery } from './Gallery';
 
 const meta = {
   component: Gallery,
 };
-
 const Default = {
   args: {
     images: [
       {
-        src: '/path/to/image.jpg',
         alt: 'Image alt tag',
+        src: '/path/to/image.jpg',
         width: 640,
       },
     ],

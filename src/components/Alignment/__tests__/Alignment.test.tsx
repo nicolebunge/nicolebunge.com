@@ -1,9 +1,10 @@
 import { composeStories } from '@storybook/react';
 import { render } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
+
 import * as stories from '../Alignment.stories';
 
-const { Default, AlignCenter, Center, JustifyCenter } = composeStories(stories);
+const { AlignCenter, Center, Default, JustifyCenter } = composeStories(stories);
 
 describe('Alignment component', () => {
   it('should render correctly', () => {

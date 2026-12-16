@@ -28,10 +28,10 @@ function Home() {
             <Column span={5} start={6}>
               <Link to={ABOUT.path}>
                 <Image
-                  src="nicolebunge.com/gallery/image-01.jpg"
                   alt="Nicole Bunge"
-                  width={464}
                   height={464}
+                  src="nicolebunge.com/gallery/image-01.jpg"
+                  width={464}
                 />
               </Link>
             </Column>
@@ -55,10 +55,10 @@ function Home() {
             <Column span={4} start={3}>
               <Link to={ACTING.path}>
                 <Image
-                  src="nicolebunge.com/gallery/portrait/10_kqpbxw.jpg"
                   alt="Nicole Bunge"
-                  width={451}
                   height={602}
+                  src="nicolebunge.com/gallery/portrait/10_kqpbxw.jpg"
+                  width={451}
                 />
               </Link>
             </Column>
@@ -84,10 +84,10 @@ function Home() {
             <Column span={5} start={8}>
               <Link to={THEATRE_PEDAGOGY.path}>
                 <Image
-                  src="nicolebunge.com/home/theaterpaedagogik.jpg"
                   alt="Nicole Bunge"
-                  width={464}
                   height={464}
+                  src="nicolebunge.com/home/theaterpaedagogik.jpg"
+                  width={464}
                 />
               </Link>
             </Column>
@@ -111,10 +111,10 @@ function Home() {
             <Column span={4} start={1}>
               <Link to={DANCING.path}>
                 <Image
-                  src="nicolebunge.com/tanz-rumba.jpg"
                   alt="Rumba Tanz"
-                  width={464}
                   height={464}
+                  src="nicolebunge.com/tanz-rumba.jpg"
+                  width={464}
                 />
               </Link>
             </Column>

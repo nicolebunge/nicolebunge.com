@@ -1,7 +1,7 @@
 import type { ImageLoaderProps } from 'next/image';
 
 function cloudinaryLoader(props: ImageLoaderProps): string {
-  const { src, quality = 'auto', width } = props;
+  const { quality = 'auto', src, width } = props;
   const params = {
     c: 'limit',
     f: 'auto',

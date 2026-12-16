@@ -1,9 +1,8 @@
-import Column from '.';
+import { Column } from './Column';
 
 const meta = {
   component: Column,
 };
-
 const Default = {
   args: {
     children: 'Column',

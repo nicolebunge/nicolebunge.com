@@ -1,5 +1,7 @@
+import type { AnchorHTMLAttributes, ReactNode } from 'react';
+
 import NextLink from 'next/link';
-import { AnchorHTMLAttributes, ReactNode } from 'react';
+
 import { isExternalUrl } from '../../utils/string';
 
 interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
@@ -10,14 +12,14 @@ interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
 }
 
 function Link(props: LinkProps) {
-  const { to, external = false, ...otherProps } = props;
+  const { external = false, to, ...otherProps } = props;
 
   if (external || isExternalUrl(to)) {
-    return <a href={to} target="_blank" rel="noopener noreferrer" {...otherProps} />;
+    return <a href={to} rel="noopener noreferrer" target="_blank" {...otherProps} />;
   }
 
   return <NextLink href={to} {...otherProps} />;
 }
 
 export type { LinkProps };
-export default Link;
+export { Link };

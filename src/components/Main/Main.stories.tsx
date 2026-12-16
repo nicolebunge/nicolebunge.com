@@ -1,9 +1,8 @@
-import Main from '.';
+import { Main } from './Main';
 
 const meta = {
   component: Main,
 };
-
 const Default = {
   args: {
     children: 'Main',

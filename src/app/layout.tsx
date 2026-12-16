@@ -1,15 +1,16 @@
-import { Layout } from '@/components';
 import type { Metadata } from 'next';
+
 import { Source_Sans_3 } from 'next/font/google';
+
+import { Layout } from '@/components';
+
 import './globals.css';
 
 const sourceSans = Source_Sans_3({
-  variable: '--font-source-sans',
   subsets: ['latin'],
+  variable: '--font-source-sans',
 });
-
 const metadata: Metadata = {
-  title: 'Nicole Bunge',
   description:
     'Schauspielerin & Theaterpädagogin. Schauspielerin am Berliner Kriminal Theater, sowie am Theater aus dem Koffer. Dozentin an der Reduta Schauspielschule Berlin.',
   openGraph: {
@@ -18,6 +19,7 @@ const metadata: Metadata = {
     title: 'Nicole Bunge',
     type: 'website',
   },
+  title: 'Nicole Bunge',
   twitter: {
     card: 'summary',
     creator: '@BungeNicole',
@@ -27,11 +29,11 @@ const metadata: Metadata = {
   },
 };
 
-function RootLayout(
-  props: Readonly<{
-    children: React.ReactNode;
-  }>,
-) {
+interface RootLayoutProps {
+  children: React.ReactNode;
+}
+
+function RootLayout(props: Readonly<RootLayoutProps>) {
   const { children } = props;
 
   return (

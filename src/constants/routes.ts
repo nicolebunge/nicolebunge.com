@@ -1,39 +1,34 @@
-export const INDEX = {
+const INDEX = {
   name: 'Home',
   path: '/',
 };
-
-export const ABOUT = {
+const ABOUT = {
   name: 'Über mich',
   path: '/ueber-mich/',
 };
-
-export const ACTING = {
+const ACTING = {
   name: 'Schauspiel',
   path: '/schauspiel/',
 };
-
-export const DANCING = {
+const DANCING = {
   name: 'Tanz',
   path: '/tanz/',
 };
-
-export const GALLERY = {
+const GALLERY = {
   name: 'Galerie',
   path: '/galerie/',
 };
-
-export const IMPRINT = {
+const IMPRINT = {
   name: 'Impressum',
   path: '/impressum/',
 };
-
-export const PRIVACY = {
+const PRIVACY = {
   name: 'Datenschutz',
   path: '/datenschutz/',
 };
-
-export const THEATRE_PEDAGOGY = {
+const THEATRE_PEDAGOGY = {
   name: 'Theaterpädagogik',
   path: '/theaterpaedagogik/',
 };
+
+export { ABOUT, ACTING, DANCING, GALLERY, IMPRINT, INDEX, PRIVACY, THEATRE_PEDAGOGY };

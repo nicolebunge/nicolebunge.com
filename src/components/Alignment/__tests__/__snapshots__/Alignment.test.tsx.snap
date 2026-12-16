@@ -8,13 +8,13 @@ exports[`Alignment component > should align content to center 1`] = `
 
 exports[`Alignment component > should center content 1`] = `
 <div
-  class="alignment undefined"
+  class="undefined alignment"
 />
 `;
 
 exports[`Alignment component > should justify content to center 1`] = `
 <div
-  class="alignment undefined"
+  class="undefined alignment"
 />
 `;
 

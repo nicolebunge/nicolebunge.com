@@ -10,6 +10,10 @@ export default defineConfig({
     },
   },
   test: {
+    coverage: {
+      exclude: ['**/*.d.ts'],
+      include: ['src/**'],
+    },
     css: {
       include: /.+/,
       modules: {
@@ -17,9 +21,5 @@ export default defineConfig({
       },
     },
     environment: 'happy-dom',
-    coverage: {
-      include: ['src/**'],
-      exclude: ['**/*.d.ts'],
-    },
   },
 });

@@ -1,5 +1,7 @@
+import type { HTMLAttributes, ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes, ReactNode } from 'react';
+
 import { main } from './Main.module.css';
 
 interface MainProps extends HTMLAttributes<HTMLDivElement> {
@@ -13,4 +15,4 @@ function Main(props: MainProps) {
 }
 
 export type { MainProps };
-export default Main;
+export { Main };

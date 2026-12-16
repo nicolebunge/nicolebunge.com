@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+
 import cloudinaryLoader from '../cloudinary';
 
 describe('cloudinaryLoader', () => {
@@ -11,7 +12,7 @@ describe('cloudinaryLoader', () => {
   });
 
   it('reflects an explicit quality value in the URL', () => {
-    const result = cloudinaryLoader({ src: 'photo.jpg', width: 800, quality: 80 });
+    const result = cloudinaryLoader({ quality: 80, src: 'photo.jpg', width: 800 });
 
     expect(result).toBe(
       'https://res.cloudinary.com/nicolebunge/image/upload/c_limit,f_auto,q_80,w_800/v1627923793/photo.jpg',

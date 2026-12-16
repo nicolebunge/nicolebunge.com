@@ -1,5 +1,7 @@
+import type { HTMLAttributes, ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes, ReactNode } from 'react';
+
 import { grid } from './Grid.module.css';
 
 interface GridProps extends HTMLAttributes<HTMLDivElement> {
@@ -13,4 +15,4 @@ function Grid(props: GridProps) {
 }
 
 export type { GridProps };
-export default Grid;
+export { Grid };

@@ -1,5 +1,7 @@
+import type { HTMLAttributes, ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes, ReactNode } from 'react';
+
 import { header } from './Header.module.css';
 
 interface HeaderProps extends HTMLAttributes<HTMLDivElement> {
@@ -13,4 +15,4 @@ function Header(props: HeaderProps) {
 }
 
 export type { HeaderProps };
-export default Header;
+export { Header };

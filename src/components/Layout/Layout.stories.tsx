@@ -1,9 +1,8 @@
-import Layout from '.';
+import { Layout } from './Layout';
 
 const meta = {
   component: Layout,
 };
-
 const Default = {
   args: {
     children: 'Main Content',

@@ -1,6 +1,8 @@
+import type { HTMLAttributes } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes } from 'react';
-import Link from '../Link';
+
+import { Link } from '../Link/Link';
 import {
   navigation,
   navigation__link,
@@ -9,14 +11,14 @@ import {
   'navigation__list--inline' as navigation__listInline,
 } from './Navigation.module.css';
 
-interface Route {
-  name: string;
-  path: string;
-}
-
 interface NavigationProps extends HTMLAttributes<HTMLDivElement> {
   inline?: boolean;
   routes: Route[];
+}
+
+interface Route {
+  name: string;
+  path: string;
 }
 
 function Navigation(props: NavigationProps) {
@@ -24,9 +26,9 @@ function Navigation(props: NavigationProps) {
 
   return (
     <nav
+      aria-label="sekundäre Menü"
       className={clsx(className, navigation)}
       role="navigation"
-      aria-label="sekundäre Menü"
       {...otherProps}
     >
       {routes && (
@@ -38,9 +40,9 @@ function Navigation(props: NavigationProps) {
           {routes.map((route) => (
             <li key={route.path}>
               <Link
-                to={route.path}
-                className={navigation__link}
                 activeClassName={navigation__linkActive}
+                className={navigation__link}
+                to={route.path}
               >
                 {route.name}
               </Link>
@@ -53,4 +55,4 @@ function Navigation(props: NavigationProps) {
 }
 
 export type { NavigationProps };
-export default Navigation;
+export { Navigation };

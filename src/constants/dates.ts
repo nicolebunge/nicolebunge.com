@@ -1,1 +1,3 @@
-export const NOW = new Date();
+const NOW = new Date();
+
+export { NOW };
