@@ -1,5 +1,8 @@
 import clsx from 'clsx';
-import Image, { ImageProps } from '../Image';
+
+import type { ImageProps  } from '../Image/Image';
+
+import { Image } from '../Image/Image';
 import { gallery, gallery__item } from './Gallery.module.css';
 
 interface GalleryProps {
@@ -15,7 +18,7 @@ function Gallery(props: GalleryProps) {
       {images.map((image, index) => (
         <li className={gallery__item} key={index}>
           <figure>
-            <Image {...image} />
+            <Image {...image} alt={image.alt} />
           </figure>
         </li>
       ))}
@@ -24,4 +27,4 @@ function Gallery(props: GalleryProps) {
 }
 
 export type { GalleryProps };
-export default Gallery;
+export { Gallery };

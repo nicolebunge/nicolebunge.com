@@ -17,13 +17,13 @@ interface Organization {
 }
 
 interface ResolvedProduction {
-  id: string;
-  slug: string;
-  name: string;
-  role: string;
-  organization: Organization;
-  directors: Director[];
   date?: string;
+  directors: Director[];
+  id: string;
+  name: string;
+  organization: Organization;
+  role: string;
+  slug: string;
   url?: string;
 }
 
@@ -62,7 +62,6 @@ const theaterAkademieStuttgart = findOrganizationByName('Theater Akademie Stuttg
 const theaterAusDemKoffer = findOrganizationByName('Theater aus dem Koffer')!;
 const theaterKompagnieStuttgart = findOrganizationByName('Theater Kompagnie Stuttgart')!;
 const zav = findOrganizationByName('ZAV')!;
-
 const akkaya = findDirectorByName('Ben Akkaya')!;
 const borlan = findDirectorByName('Attila Borlan')!;
 const jovanovic = findDirectorByName('Aleksandar Jovanovic')!;

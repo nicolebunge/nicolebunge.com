@@ -1,5 +1,6 @@
-import { ResolvedProduction } from '@/data/utils';
-import Production from '../Production';
+import type { ResolvedProduction } from '@/data/utils';
+
+import { Production } from '../Production/Production';
 
 interface ProductionsProps {
   productions: ResolvedProduction[];
@@ -20,4 +21,4 @@ function Productions(props: ProductionsProps) {
 }
 
 export type { ProductionsProps };
-export default Productions;
+export { Productions };

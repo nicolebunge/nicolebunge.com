@@ -1,5 +1,6 @@
+import type { Metadata } from 'next';
+
 import { Column, Grid, Row, Section } from '@/components';
-import { Metadata } from 'next';
 
 const metadata: Metadata = {
   title: 'Tanz',

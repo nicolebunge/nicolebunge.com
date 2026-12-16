@@ -1,6 +1,7 @@
+import type { Metadata } from 'next';
+
 import { Column, Grid, Link, Row, Section } from '@/components';
 import { bismarckschule, reduta, steinenbergSchule } from '@/data/utils';
-import { Metadata } from 'next';
 
 const metadata: Metadata = {
   title: 'Theaterpädagogik',

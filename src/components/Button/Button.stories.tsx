@@ -1,9 +1,8 @@
-import Button from '.';
+import { Button } from './Button';
 
 const meta = {
   component: Button,
 };
-
 const Default = {
   args: {
     children: 'Button',

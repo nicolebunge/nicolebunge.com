@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+
 import { Column, Grid, Link, List, Productions, Row, Section } from '@/components';
 import publications from '@/data/publications.json';
 import {
@@ -13,12 +15,10 @@ import {
   theaterKompagnieStuttgart,
   zav,
 } from '@/data/utils';
-import { Metadata } from 'next';
 
 const metadata: Metadata = {
   title: 'Schauspiel',
 };
-
 const allProductions = getProductions();
 
 function ActingPage() {

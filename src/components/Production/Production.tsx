@@ -1,11 +1,12 @@
-import { ResolvedProduction } from '@/data/utils';
-import Link from '../Link';
+import type { ResolvedProduction } from '@/data/utils';
+
 import { formatList } from '../../utils/string';
+import { Link } from '../Link/Link';
 
 type ProductionProps = ResolvedProduction;
 
 function Production(props: ProductionProps) {
-  const { name, role, directors, organization, url } = props;
+  const { directors, name, organization, role, url } = props;
 
   return (
     <p>
@@ -25,4 +26,4 @@ function Production(props: ProductionProps) {
 }
 
 export type { ProductionProps };
-export default Production;
+export { Production };

@@ -1,4 +1,4 @@
-import List from '.';
+import { List } from './List';
 
 const meta = {
   component: List,
@@ -14,7 +14,6 @@ const items = [
   { id: 2, name: 'Two' },
   { id: 3, name: 'Three' },
 ] as const satisfies Item[];
-
 const Default = {
   args: {
     items,

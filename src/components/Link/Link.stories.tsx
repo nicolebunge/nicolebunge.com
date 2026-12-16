@@ -1,16 +1,14 @@
-import Link from '.';
+import { Link } from './Link';
 
 const meta = {
   component: Link,
 };
-
 const Default = {
   args: {
     children: 'Internal Link',
     to: '/',
   },
 };
-
 const External = {
   args: {
     children: 'External Link',

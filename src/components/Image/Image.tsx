@@ -1,10 +1,14 @@
-import NextImage, { ImageProps as NextImageProps } from 'next/image';
+import type { ImageProps as NextImageProps } from 'next/image';
+
+import NextImage from 'next/image';
 
 type ImageProps = NextImageProps;
 
 function Image(props: ImageProps) {
-  return <NextImage {...props} height={100} />;
+  const { alt, ...otherProps } = props;
+
+  return <NextImage alt={alt} {...otherProps} height={100} />;
 }
 
 export type { ImageProps };
-export default Image;
+export { Image };

@@ -1,11 +1,13 @@
+import type { ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { ReactNode } from 'react';
-import Link from '../Link';
+
+import { Link } from '../Link/Link';
 import { button } from './Button.module.css';
 
 interface ButtonProps {
-  className?: string;
   children: ReactNode;
+  className?: string;
   to: string;
 }
 
@@ -16,4 +18,4 @@ function Button(props: ButtonProps) {
 }
 
 export type { ButtonProps };
-export default Button;
+export { Button };

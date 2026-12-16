@@ -1,9 +1,8 @@
-import Header from '.';
+import { Header } from './Header';
 
 const meta = {
   component: Header,
 };
-
 const Default = {
   args: {
     children: 'Header',

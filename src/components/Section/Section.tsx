@@ -1,5 +1,7 @@
+import type { HTMLAttributes, ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes, ReactNode } from 'react';
+
 import { section, 'section--full' as sectionFull } from './Section.module.css';
 
 interface SectionProps extends HTMLAttributes<HTMLDivElement> {
@@ -21,4 +23,4 @@ function Section(props: SectionProps) {
 }
 
 export type { SectionProps };
-export default Section;
+export { Section };

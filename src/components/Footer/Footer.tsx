@@ -1,5 +1,7 @@
+import type { HTMLAttributes, ReactNode } from 'react';
+
 import clsx from 'clsx';
-import { HTMLAttributes, ReactNode } from 'react';
+
 import { footer } from './Footer.module.css';
 
 interface FooterProps extends HTMLAttributes<HTMLElement> {
@@ -13,4 +15,4 @@ function Footer(props: FooterProps) {
 }
 
 export type { FooterProps };
-export default Footer;
+export { Footer };

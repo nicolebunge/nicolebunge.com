@@ -1,9 +1,8 @@
-import Row from '.';
+import { Row } from './Row';
 
 const meta = {
   component: Row,
 };
-
 const Default = {
   args: {
     children: 'Row',

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+
 import { getProductions } from '../utils';
 
 describe('getProductions', () => {
@@ -35,9 +36,9 @@ describe('getProductions', () => {
 
     expect(production).toMatchObject({
       id: 'e18ec8cb-abe1-4d08-85f2-cc84addf481b',
-      slug: 'ausser-kontrolle',
       name: 'Außer Kontrolle',
       role: 'Ein Körper',
+      slug: 'ausser-kontrolle',
     });
   });
 
